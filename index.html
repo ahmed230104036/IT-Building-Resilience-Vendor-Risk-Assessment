@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUT IT Security Assessment | El Sewedy University of Technology</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shield-halved"></i>
+                <span>SUT Security</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#physical">Physical Security</a></li>
+                <li><a href="#vendor">Vendor Risk</a></li>
+                <li><a href="#bcp">BCP/DR</a></li>
+                <li><a href="#risk-matrix">Risk Matrix</a></li>
+                <li><a href="#policy">Policy</a></li>
+                <li><a href="#compliance">Compliance</a></li>
+                <li><a href="#gap-analysis">Gap Analysis</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-university"></i>
+                <span>El Sewedy University of Technology</span>
+            </div>
+            <h1>IT Building Resilience & <br><span class="gradient-text">Vendor Risk Assessment</span></h1>
+            <p class="hero-subtitle">Comprehensive security assessment covering physical controls, vendor dependencies, and business continuity planning</p>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-building"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-value">68%</span>
+                        <span class="stat-label">Physical Security</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-handshake"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-value">7.9/10</span>
+                        <span class="stat-label">Vendor Risk</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-value">2K+</span>
+                        <span class="stat-label">Students</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-server"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-value">10</span>
+                        <span class="stat-label">Critical Servers</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-buttons">
+                <a href="#overview" class="btn btn-primary">
+                    <i class="fas fa-arrow-down"></i> Explore Assessment
+                </a>
+                <a href="#executive" class="btn btn-secondary">
+                    <i class="fas fa-file-pdf"></i> Executive Summary
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-card card-1">
+                <i class="fas fa-lock"></i>
+                <span>Access Control</span>
+            </div>
+            <div class="floating-card card-2">
+                <i class="fas fa-video"></i>
+                <span>CCTV</span>
+            </div>
+            <div class="floating-card card-3">
+                <i class="fas fa-fire-extinguisher"></i>
+                <span>Fire Safety</span>
+            </div>
+            <div class="floating-card card-4">
+                <i class="fas fa-network-wired"></i>
+                <span>Network</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Project Overview</span>
+                <h2>University Profile</h2>
+                <p>Detailed assessment of El Sewedy University of Technology's IT infrastructure</p>
+            </div>
+            
+            <div class="overview-grid">
+                <div class="info-card">
+                    <div class="info-card-header">
+                        <i class="fas fa-university"></i>
+                        <h3>University Details</h3>
+                    </div>
+                    <div class="info-card-content">
+                        <div class="info-row">
+                            <span class="info-label">Name</span>
+                            <span class="info-value">El Sewedy University of Technology (SUT)</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Type</span>
+                            <span class="info-value">Polytechnic University</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Location</span>
+                            <span class="info-value">10th of Ramadan, Egypt</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Established</span>
+                            <span class="info-value">2023</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Students</span>
+                            <span class="info-value">2,000+ enrolled</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Partner</span>
+                            <span class="info-value">Amity University (India)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-card-header">
+                        <i class="fas fa-building"></i>
+                        <h3>IT Building (ICT Center)</h3>
+                    </div>
+                    <div class="info-card-content">
+                        <div class="info-row">
+                            <span class="info-label">Building</span>
+                            <span class="info-value">ICT & Data Center Building</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Floors</span>
+                            <span class="info-value">3 Floors + Basement</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Total Area</span>
+                            <span class="info-value">2,000 m²</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Year Built</span>
+                            <span class="info-value">2023</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Facility Type</span>
+                            <span class="info-value">State-of-the-art</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floor Layout -->
+    <div class="overview-grid mt-40">
+        <div class="info-card" style="grid-column: span 2;">
+            <div class="info-card-header">
+                <i class="fas fa-layer-group"></i>
+                <h3>Building Floor Layout</h3>
+            </div>
+            <div class="info-card-content">
+                <table class="risk-table">
+                    <thead>
+                        <tr>
+                            <th>Floor</th>
+                            <th>Function</th>
+                            <th>Security Zone</th>
+                            <th>Critical Assets</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Basement</strong></td>
+                            <td>UPS Room, Generator, Cable Distribution</td>
+                            <td><span class="risk-badge risk-high">Zone A - Restricted</span></td>
+                            <td>Power Systems, MDF</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ground Floor</strong></td>
+                            <td>Reception, Help Desk, NOC</td>
+                            <td><span class="risk-badge risk-medium">Zone B - Semi-Public</span></td>
+                            <td>NOC Workstations, Access Control</td>
+                        </tr>
+                        <tr>
+                            <td><strong>1st Floor</strong></td>
+                            <td>Server Room, Data Center, Telecom</td>
+                            <td><span class="risk-badge risk-critical">Zone C - Critical</span></td>
+                            <td>Servers, Storage, Core Switches</td>
+                        </tr>
+                        <tr>
+                            <td><strong>2nd Floor</strong></td>
+                            <td>ICT Staff Offices, Smart Labs</td>
+                            <td><span class="risk-badge risk-low">Zone D - Internal</span></td>
+                            <td>Dev Servers, Backup Systems</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    </div>
+    </section>
+
+    <!-- Physical Security Section -->
+    <section id="physical" class="section" style="background: rgba(255,255,255,0.02);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Security Assessment</span>
+                <h2>Physical Security Controls</h2>
+                <p>Comprehensive evaluation of access control, surveillance, and environmental systems</p>
+            </div>
+
+            <div class="assessment-grid">
+                <div class="assessment-card">
+                    <div class="assessment-icon">
+                        <i class="fas fa-door-open"></i>
+                    </div>
+                    <h3>Access Control</h3>
+                    <p>Card readers, biometric access, visitor management systems</p>
+                    <div class="score-bar">
+                        <div class="score-fill yellow" style="width: 65%;"></div>
+                    </div>
+                    <div class="score-text">
+                        <span class="score-label">Score</span>
+                        <span class="score-value">65%</span>
+                    </div>
+                </div>
+
+                <div class="assessment-card">
+                    <div class="assessment-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>CCTV Surveillance</h3>
+                    <p>16 cameras, 30-day retention, daytime monitoring only</p>
+                    <div class="score-bar">
+                        <div class="score-fill red" style="width: 55%;"></div>
+                    </div>
+                    <div class="score-text">
+                        <span class="score-label">Score</span>
+                        <span class="score-value">55%</span>
+                    </div>
+                </div>
+
+                <div class="assessment-card">
+                    <div class="assessment-icon">
+                        <i class="fas fa-fire-extinguisher"></i>
+                    </div>
+                    <h3>Fire Protection</h3>
+                    <p>Smoke detectors, FM-200 suppression, emergency exits</p>
+                    <div class="score-bar">
+                        <div class="score-fill green" style="width: 80%;"></div>
+                    </div>
+                    <div class="score-text">
+                        <span class="score-label">Score</span>
+                        <span class="score-value">80%</span>
+                    </div>
+                </div>
+
+                <div class="assessment-card">
+                    <div class="assessment-icon">
+                        <i class="fas fa-temperature-low"></i>
+                    </div>
+                    <h3>Environmental</h3>
+                    <p>Cooling, humidity control, water leak detection</p>
+                    <div class="score-bar">
+                        <div class="score-fill yellow" style="width: 70%;"></div>
+                    </div>
+                    <div class="score-text">
+                        <span class="score-label">Score</span>
+                        <span class="score-value">70%</span>
+                    </div>
+                </div>
+
+                <div class="assessment-card">
+                    <div class="assessment-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Power Systems</h3>
+                    <p>UPS, diesel generator, surge protection</p>
+                    <div class="score-bar">
+                        <div class="score-fill green" style="width: 83%;"></div>
+                    </div>
+                    <div class="score-text">
+                        <span class="score-label">Score</span>
+                        <span class="score-value">83%</span>
+                    </div>
+                </div>
+
+                <div class="assessment-card">
+                    <div class="assessment-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Overall Score</h3>
+                    <p>Combined physical security rating</p>
+                    <div class="score-bar">
+                        <div class="score-fill yellow" style="width: 68%;"></div>
+                    </div>
+                    <div class="score-text">
+                        <span class="score-label">Score</span>
+                        <span class="score-value text-warning">68%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Findings -->
+            <div class="risk-matrix">
+                <h3><i class="fas fa-exclamation-triangle text-warning"></i> Key Findings & Risks</h3>
+                <table class="risk-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Finding</th>
+                            <th>Category</th>
+                            <th>Risk Level</th>
+                            <th>Recommendation</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>CCTV-001</td>
+                            <td>No 24/7 active monitoring</td>
+                            <td>Surveillance</td>
+                            <td><span class="risk-badge risk-critical">Critical</span></td>
+                            <td>Outsource to SOC</td>
+                        </tr>
+                        <tr>
+                            <td>CCTV-002</td>
+                            <td>No backup recording system</td>
+                            <td>Surveillance</td>
+                            <td><span class="risk-badge risk-critical">Critical</span></td>
+                            <td>Install secondary NVR</td>
+                        </tr>
+                        <tr>
+                            <td>AC-001</td>
+                            <td>No anti-tailgating measures</td>
+                            <td>Access Control</td>
+                            <td><span class="risk-badge risk-high">High</span></td>
+                            <td>Install turnstile</td>
+                        </tr>
+                        <tr>
+                            <td>ENV-001</td>
+                            <td>Only N+1 cooling redundancy</td>
+                            <td>Environmental</td>
+                            <td><span class="risk-badge risk-high">High</span></td>
+                            <td>Add N+2 capacity</td>
+                        </tr>
+                        <tr>
+                            <td>AC-002</td>
+                            <td>Basement lacks biometric</td>
+                            <td>Access Control</td>
+                            <td><span class="risk-badge risk-medium">Medium</span></td>
+                            <td>Upgrade access system</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vendor Risk Section -->
+    <section id="vendor" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Vendor Assessment</span>
+                <h2>Critical Vendor Risk Analysis</h2>
+                <p>Evaluation of key service providers and their impact on university operations</p>
+            </div>
+
+            <div class="vendor-grid">
+                <!-- ExamSecure Card -->
+                <div class="vendor-card">
+                    <div class="vendor-header">
+                        <div class="vendor-info">
+                            <div class="vendor-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="vendor-name">
+                                <h3>ExamSecure Pro</h3>
+                                <span>Online Examination System</span>
+                            </div>
+                        </div>
+                        <span class="risk-badge risk-critical">Critical</span>
+                    </div>
+                    <div class="vendor-body">
+                        <div class="vendor-stats">
+                            <div class="vendor-stat">
+                                <span class="vendor-stat-value text-success">99.7%</span>
+                                <span class="vendor-stat-label">Uptime (Actual)</span>
+                            </div>
+                            <div class="vendor-stat">
+                                <span class="vendor-stat-value">$50K</span>
+                                <span class="vendor-stat-label">Annual Cost</span>
+                            </div>
+                            <div class="vendor-stat">
+                                <span class="vendor-stat-value text-success">✓</span>
+                                <span class="vendor-stat-label">SOC2 Certified</span>
+                            </div>
+                            <div class="vendor-stat">
+                                <span class="vendor-stat-value">2K+</span>
+                                <span class="vendor-stat-label">Students Affected</span>
+                            </div>
+                        </div>
+                        <p style="color: var(--gray-light); font-size: 0.9rem;">
+                            <strong class="text-warning">⚠️ Key Risk:</strong> No backup exam platform if vendor fails during exam period
+                        </p>
+                    </div>
+                </div>
+
+                <!-- ISP Card -->
+                <div class="vendor-card">
+                    <div class="vendor-header">
+                        <div class="vendor-info">
+                            <div class="vendor-icon">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div class="vendor-name">
+                                <h3>SUTConnect ISP</h3>
+                                <span>Primary Internet Provider</span>
+                            </div>
+                        </div>
+                        <span class="risk-badge risk-critical">Critical</span>
+                    </div>
+                    <div class="vendor-body">
+                        <div class="vendor-stats">
+                            <div class="vendor-stat">
+                                <span class="vendor-stat-value text-danger">99.6%</span>
+                                <span class="vendor-stat-label">Uptime (Missed SLA)</span>
+                            </div>
+                            <div class="vendor-stat">
+                                <span class="vendor-stat-value">1 Gbps</span>
+                                <span class="vendor-stat-label">Bandwidth</span>
+                            </div>
+                            <div class="vendor-stat">
+                                <span class="vendor-stat-value text-warning">3</span>
+                                <span class="vendor-stat-label">Outages (12 mo)</span>
+                            </div>
+                            <div class="vendor-stat">
+                                <span class="vendor-stat-value">$24K</span>
+                                <span class="vendor-stat-label">Annual Cost</span>
+                            </div>
+                        </div>
+                        <p style="color: var(--gray-light); font-size: 0.9rem;">
+                            <strong class="text-danger">🔴 Critical:</strong> Single fiber path to campus - construction could cause total outage
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Single Points of Failure -->
+            <div class="risk-matrix">
+                <h3><i class="fas fa-link-slash text-danger"></i> Single Points of Failure</h3>
+                <table class="risk-table">
+                    <thead>
+                        <tr>
+                            <th>SPOF ID</th>
+                            <th>Description</th>
+                            <th>Impact</th>
+                            <th>Mitigation Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>SPOF-1</td>
+                            <td>Single fiber path to campus</td>
+                            <td>Complete internet loss</td>
+                            <td><span class="risk-badge risk-critical">❌ Not Mitigated</span></td>
+                        </tr>
+                        <tr>
+                            <td>SPOF-2</td>
+                            <td>No alternative exam platform</td>
+                            <td>Exam period disruption</td>
+                            <td><span class="risk-badge risk-critical">❌ Not Mitigated</span></td>
+                        </tr>
+                        <tr>
+                            <td>SPOF-3</td>
+                            <td>Single main router (no HA)</td>
+                            <td>Network outage</td>
+                            <td><span class="risk-badge risk-high">⚠️ Partial</span></td>
+                        </tr>
+                        <tr>
+                            <td>SPOF-4</td>
+                            <td>Manual ISP failover</td>
+                            <td>15-30 min downtime</td>
+                            <td><span class="risk-badge risk-high">⚠️ Partial</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- BCP/DR Section -->
+    <section id="bcp" class="section" style="background: rgba(255,255,255,0.02);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Business Continuity</span>
+                <h2>BCP/DR Playbooks</h2>
+                <p>Disaster recovery scenarios and response procedures</p>
+            </div>
+
+            <div class="tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="scenario1">
+                        <i class="fas fa-graduation-cap"></i> Exam System Outage
+                    </button>
+                    <button class="tab-btn" data-tab="scenario2">
+                        <i class="fas fa-wifi"></i> Internet Outage
+                    </button>
+                </div>
+
+                <!-- Scenario 1 -->
+                <div class="tab-content active" id="scenario1">
+                    <div class="info-card">
+                        <div class="info-card-header" style="background: linear-gradient(135deg, #ef4444, #f97316);">
+                            <i class="fas fa-exclamation-circle"></i>
+                            <h3>Scenario: ExamSecure System Outage During Finals</h3>
+                        </div>
+                        <div class="info-card-content">
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <h4>0-5 Minutes: Detection</h4>
+                                    <p>Verify outage is not local, check ExamSecure status page, contact vendor support</p>
+                                </div>
+                                <div class="timeline-item">
+                                    <h4>5-15 Minutes: Initial Response</h4>
+                                    <p>Declare P1 incident, notify students to wait, send faculty update</p>
+                                </div>
+                                <div class="timeline-item">
+                                    <h4>15-30 Minutes: Assessment</h4>
+                                    <p>Get vendor ETA. If &lt;2 hours: extend exam time. If &gt;2 hours: activate backup plan</p>
+                                </div>
+                                <div class="timeline-item">
+                                    <h4>30+ Minutes: Backup Activation</h4>
+                                    <p>Cancel online exams, retrieve paper copies, prepare physical exam rooms</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scenario 2 -->
+                <div class="tab-content" id="scenario2">
+                    <div class="info-card">
+                        <div class="info-card-header" style="background: linear-gradient(135deg, #f59e0b, #eab308);">
+                            <i class="fas fa-network-wired"></i>
+                            <h3>Scenario: Complete Internet Outage</h3>
+                        </div>
+                        <div class="info-card-content">
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <h4>0-5 Minutes: Verification</h4>
+                                    <p>Check both ISP links, verify internal network working, contact ISP support</p>
+                                </div>
+                                <div class="timeline-item">
+                                    <h4>5-10 Minutes: Automatic Failover</h4>
+                                    <p>BGP should failover to backup ISP within 5 minutes automatically</p>
+                                </div>
+                                <div class="timeline-item">
+                                    <h4>10-15 Minutes: Manual Failover</h4>
+                                    <p>If auto-failover fails, manually switch routing to backup ISP</p>
+                                </div>
+                                <div class="timeline-item">
+                                    <h4>15+ Minutes: 4G Backup</h4>
+                                    <p>If both ISPs down, activate 4G routers for critical services only (exams, SIS)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recovery Objectives -->
+            <div class="overview-grid mt-40">
+                <div class="assessment-card">
+                    <div class="assessment-icon" style="background: linear-gradient(135deg, #22c55e, #16a34a);">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Recovery Time Objective</h3>
+                    <p>Maximum acceptable downtime for critical systems</p>
+                    <div class="score-bar">
+                        <div class="score-fill green" style="width: 100%;"></div>
+                    </div>
+                    <div class="score-text">
+                        <span class="score-label">Target</span>
+                        <span class="score-value">4 Hours</span>
+                    </div>
+                </div>
+                <div class="assessment-card">
+                    <div class="assessment-icon" style="background: linear-gradient(135deg, #0ea5e9, #0284c7);">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Recovery Point Objective</h3>
+                    <p>Maximum acceptable data loss</p>
+                    <div class="score-bar">
+                        <div class="score-fill green" style="width: 100%;"></div>
+                    </div>
+                    <div class="score-text">
+                        <span class="score-label">Target</span>
+                        <span class="score-value">1 Hour</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+
+    <!-- Risk Matrix Section -->
+    <section id="risk-matrix" class="section" style="background: rgba(255,255,255,0.02);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Risk Analysis</span>
+                <h2>Risk Assessment Matrix</h2>
+                <p>Comprehensive risk scoring for physical security and vendor risks</p>
+            </div>
+
+            <!-- Risk Scoring Guide -->
+            <div class="overview-grid mb-40">
+                <div class="info-card">
+                    <div class="info-card-header" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed);">
+                        <i class="fas fa-chart-bar"></i>
+                        <h3>Likelihood Scale</h3>
+                    </div>
+                    <div class="info-card-content">
+                        <div class="info-row"><span class="info-label">1 - Rare</span><span class="info-value">Less than once per 5 years</span></div>
+                        <div class="info-row"><span class="info-label">2 - Unlikely</span><span class="info-value">Once per 2-5 years</span></div>
+                        <div class="info-row"><span class="info-label">3 - Possible</span><span class="info-value">Once per 1-2 years</span></div>
+                        <div class="info-row"><span class="info-label">4 - Likely</span><span class="info-value">Several times per year</span></div>
+                        <div class="info-row"><span class="info-label">5 - Almost Certain</span><span class="info-value">Monthly or more</span></div>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-card-header" style="background: linear-gradient(135deg, #ec4899, #db2777);">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h3>Impact Scale</h3>
+                    </div>
+                    <div class="info-card-content">
+                        <div class="info-row"><span class="info-label">1 - Negligible</span><span class="info-value">< $1,000</span></div>
+                        <div class="info-row"><span class="info-label">2 - Minor</span><span class="info-value">$1,000 - $10,000</span></div>
+                        <div class="info-row"><span class="info-label">3 - Moderate</span><span class="info-value">$10,000 - $50,000</span></div>
+                        <div class="info-row"><span class="info-label">4 - Major</span><span class="info-value">$50,000 - $200,000</span></div>
+                        <div class="info-row"><span class="info-label">5 - Catastrophic</span><span class="info-value">> $200,000</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Physical Security Risk Register -->
+            <div class="risk-matrix">
+                <h3><i class="fas fa-building text-primary"></i> Physical Security Risk Register</h3>
+                <table class="risk-table">
+                    <thead>
+                        <tr>
+                            <th>Risk ID</th>
+                            <th>Description</th>
+                            <th>L</th>
+                            <th>I</th>
+                            <th>Score</th>
+                            <th>Risk Level</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>PHY-001</td>
+                            <td>Unauthorized access to server room</td>
+                            <td>2</td>
+                            <td>5</td>
+                            <td>10</td>
+                            <td><span class="risk-badge risk-high">High</span></td>
+                        </tr>
+                        <tr>
+                            <td>PHY-002</td>
+                            <td>Tailgating through main entrance</td>
+                            <td>4</td>
+                            <td>3</td>
+                            <td>12</td>
+                            <td><span class="risk-badge risk-high">High</span></td>
+                        </tr>
+                        <tr>
+                            <td>PHY-003</td>
+                            <td>CCTV footage unavailable after incident</td>
+                            <td>3</td>
+                            <td>4</td>
+                            <td>12</td>
+                            <td><span class="risk-badge risk-high">High</span></td>
+                        </tr>
+                        <tr>
+                            <td>PHY-004</td>
+                            <td>Server room overheating</td>
+                            <td>2</td>
+                            <td>5</td>
+                            <td>10</td>
+                            <td><span class="risk-badge risk-high">High</span></td>
+                        </tr>
+                        <tr>
+                            <td>PHY-005</td>
+                            <td>Power outage exceeding UPS capacity</td>
+                            <td>2</td>
+                            <td>5</td>
+                            <td>10</td>
+                            <td><span class="risk-badge risk-high">High</span></td>
+                        </tr>
+                        <tr>
+                            <td>PHY-006</td>
+                            <td>Fire in server room</td>
+                            <td>1</td>
+                            <td>5</td>
+                            <td>5</td>
+                            <td><span class="risk-badge risk-medium">Medium</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Vendor Risk Register -->
+            <div class="risk-matrix mt-40">
+                <h3><i class="fas fa-handshake text-primary"></i> Vendor Risk Register</h3>
+                <table class="risk-table">
+                    <thead>
+                        <tr>
+                            <th>Risk ID</th>
+                            <th>Description</th>
+                            <th>L</th>
+                            <th>I</th>
+                            <th>Score</th>
+                            <th>Risk Level</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>VND-001</td>
+                            <td>ExamSecure system outage during exams</td>
+                            <td>2</td>
+                            <td>5</td>
+                            <td>10</td>
+                            <td><span class="risk-badge risk-high">High</span></td>
+                        </tr>
+                        <tr>
+                            <td>VND-002</td>
+                            <td>Primary ISP outage</td>
+                            <td>3</td>
+                            <td>5</td>
+                            <td>15</td>
+                            <td><span class="risk-badge risk-critical">Critical</span></td>
+                        </tr>
+                        <tr>
+                            <td>VND-003</td>
+                            <td>Both ISPs fail simultaneously</td>
+                            <td>1</td>
+                            <td>5</td>
+                            <td>5</td>
+                            <td><span class="risk-badge risk-medium">Medium</span></td>
+                        </tr>
+                        <tr>
+                            <td>VND-004</td>
+                            <td>ExamSecure data breach</td>
+                            <td>2</td>
+                            <td>5</td>
+                            <td>10</td>
+                            <td><span class="risk-badge risk-high">High</span></td>
+                        </tr>
+                        <tr>
+                            <td>VND-005</td>
+                            <td>Vendor fails to patch security vulnerabilities</td>
+                            <td>3</td>
+                            <td>4</td>
+                            <td>12</td>
+                            <td><span class="risk-badge risk-high">High</span></td>
+                        </tr>
+                        <tr>
+                            <td>VND-006</td>
+                            <td>ISP performance degradation</td>
+                            <td>4</td>
+                            <td>3</td>
+                            <td>12</td>
+                            <td><span class="risk-badge risk-high">High</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Risk Level Legend -->
+            <div class="overview-grid mt-40" style="grid-template-columns: repeat(4, 1fr);">
+                <div class="assessment-card" style="text-align: center;">
+                    <span class="risk-badge risk-low" style="font-size: 1rem; padding: 10px 20px;">Low (1-4)</span>
+                    <p style="margin-top: 15px; color: var(--gray-light);">Accept or Monitor</p>
+                </div>
+                <div class="assessment-card" style="text-align: center;">
+                    <span class="risk-badge risk-medium" style="font-size: 1rem; padding: 10px 20px;">Medium (5-9)</span>
+                    <p style="margin-top: 15px; color: var(--gray-light);">Mitigation Plan Required</p>
+                </div>
+                <div class="assessment-card" style="text-align: center;">
+                    <span class="risk-badge risk-high" style="font-size: 1rem; padding: 10px 20px;">High (10-16)</span>
+                    <p style="margin-top: 15px; color: var(--gray-light);">Immediate Action</p>
+                </div>
+                <div class="assessment-card" style="text-align: center;">
+                    <span class="risk-badge risk-critical" style="font-size: 1rem; padding: 10px 20px;">Critical (17-25)</span>
+                    <p style="margin-top: 15px; color: var(--gray-light);">Escalate to Management</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Policy Section -->
+    <section id="policy" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Governance</span>
+                <h2>IT Security Policy</h2>
+                <p>Institutional security requirements that guide our assessment</p>
+            </div>
+
+            <div class="tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="policy-physical">Physical Security</button>
+                    <button class="tab-btn" data-tab="policy-vendor">Vendor Management</button>
+                    <button class="tab-btn" data-tab="policy-bcp">Business Continuity</button>
+                </div>
+
+                <!-- Physical Security Policy -->
+                <div class="tab-content active" id="policy-physical">
+                    <div class="risk-matrix">
+                        <h3><i class="fas fa-lock text-primary"></i> Physical Security Requirements</h3>
+                        <table class="risk-table">
+                            <thead>
+                                <tr><th>ID</th><th>Requirement</th><th>Priority</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>AC-001</td><td>All IT facilities must have electronic access control</td><td><span class="risk-badge risk-critical">Mandatory</span></td></tr>
+                                <tr><td>AC-002</td><td>Server rooms must use multi-factor authentication</td><td><span class="risk-badge risk-critical">Mandatory</span></td></tr>
+                                <tr><td>CCTV-003</td><td>Recordings must be retained for minimum 90 days</td><td><span class="risk-badge risk-critical">Mandatory</span></td></tr>
+                                <tr><td>CCTV-004</td><td>24/7 monitoring for critical areas</td><td><span class="risk-badge risk-high">Recommended</span></td></tr>
+                                <tr><td>ENV-003</td><td>N+1 cooling redundancy required</td><td><span class="risk-badge risk-critical">Mandatory</span></td></tr>
+                                <tr><td>FIRE-002</td><td>Gas-based suppression in server rooms</td><td><span class="risk-badge risk-critical">Mandatory</span></td></tr>
+                                <tr><td>PWR-001</td><td>UPS must provide minimum 15 minutes runtime</td><td><span class="risk-badge risk-critical">Mandatory</span></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Vendor Policy -->
+                <div class="tab-content" id="policy-vendor">
+                    <div class="risk-matrix">
+                        <h3><i class="fas fa-handshake text-primary"></i> Vendor Management Requirements</h3>
+                        <table class="risk-table">
+                            <thead>
+                                <tr><th>ID</th><th>Requirement</th><th>Priority</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>VND-001</td><td>Critical vendors must have SOC 2 or ISO 27001 certification</td><td><span class="risk-badge risk-critical">Mandatory</span></td></tr>
+                                <tr><td>VND-002</td><td>Minimum 99.5% uptime SLA for critical services</td><td><span class="risk-badge risk-critical">Mandatory</span></td></tr>
+                                <tr><td>VND-003</td><td>Data Processing Agreement must be signed</td><td><span class="risk-badge risk-critical">Mandatory</span></td></tr>
+                                <tr><td>NET-001</td><td>Primary and backup internet connections required</td><td><span class="risk-badge risk-critical">Mandatory</span></td></tr>
+                                <tr><td>NET-002</td><td>Automatic failover between ISPs</td><td><span class="risk-badge risk-high">Recommended</span></td></tr>
+                                <tr><td>NET-003</td><td>DDoS protection must be provided</td><td><span class="risk-badge risk-critical">Mandatory</span></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- BCP Policy -->
+                <div class="tab-content" id="policy-bcp">
+                    <div class="risk-matrix">
+                        <h3><i class="fas fa-sync text-primary"></i> Business Continuity Requirements</h3>
+                        <table class="risk-table">
+                            <thead>
+                                <tr><th>System Type</th><th>RTO</th><th>RPO</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Critical (Exams, SIS)</td><td>4 hours</td><td>1 hour</td></tr>
+                                <tr><td>High (LMS, Email)</td><td>8 hours</td><td>4 hours</td></tr>
+                                <tr><td>Medium (File servers)</td><td>24 hours</td><td>24 hours</td></tr>
+                            </tbody>
+                        </table>
+                        <div class="mt-40">
+                            <table class="risk-table">
+                                <thead>
+                                    <tr><th>ID</th><th>Requirement</th><th>Priority</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>BCP-001</td><td>Documented BCP/DR plan for critical systems</td><td><span class="risk-badge risk-critical">Mandatory</span></td></tr>
+                                    <tr><td>BCP-002</td><td>Annual DR testing required</td><td><span class="risk-badge risk-critical">Mandatory</span></td></tr>
+                                    <tr><td>BCP-005</td><td>Alternative operating procedures for critical periods</td><td><span class="risk-badge risk-critical">Mandatory</span></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ISO 27001 Compliance Section -->
+    <section id="compliance" class="section" style="background: rgba(255,255,255,0.02);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">ISO 27001</span>
+                <h2>Compliance Checklist</h2>
+                <p>Assessment against ISO/IEC 27001:2022 Annex A controls</p>
+            </div>
+
+            <!-- Compliance Summary -->
+            <div class="hero-stats mb-40" style="grid-template-columns: repeat(4, 1fr);">
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #22c55e, #16a34a);"><i class="fas fa-check"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-value text-success">58%</span>
+                        <span class="stat-label">Compliant</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #f59e0b, #d97706);"><i class="fas fa-exclamation"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-value text-warning">38%</span>
+                        <span class="stat-label">Partial</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #ef4444, #dc2626);"><i class="fas fa-times"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-value text-danger">4%</span>
+                        <span class="stat-label">Non-Compliant</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #6366f1, #4f46e5);"><i class="fas fa-clipboard-list"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-value">24</span>
+                        <span class="stat-label">Controls Assessed</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Compliance Details -->
+            <div class="risk-matrix">
+                <h3><i class="fas fa-shield-alt text-primary"></i> A.7 Physical Security Controls</h3>
+                <table class="risk-table">
+                    <thead>
+                        <tr><th>Control</th><th>Requirement</th><th>Status</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>A.7.1</td><td>Physical security perimeters defined</td><td><span class="risk-badge risk-low">✅ Compliant</span></td></tr>
+                        <tr><td>A.7.2</td><td>Physical entry controls</td><td><span class="risk-badge risk-low">✅ Compliant</span></td></tr>
+                        <tr><td>A.7.3</td><td>Securing offices and facilities</td><td><span class="risk-badge risk-medium">⚠️ Partial</span></td></tr>
+                        <tr><td>A.7.4.1</td><td>Continuous monitoring of premises</td><td><span class="risk-badge risk-critical">❌ Non-Compliant</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="risk-matrix mt-40">
+                <h3><i class="fas fa-cog text-primary"></i> A.8 Technology Controls</h3>
+                <table class="risk-table">
+                    <thead>
+                        <tr><th>Control</th><th>Requirement</th><th>Status</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>A.8.1</td><td>Equipment siting and protection</td><td><span class="risk-badge risk-low">✅ Compliant</span></td></tr>
+                        <tr><td>A.8.2.1</td><td>Redundancy of processing</td><td><span class="risk-badge risk-medium">⚠️ Partial</span></td></tr>
+                        <tr><td>A.8.2.3</td><td>Redundant communications</td><td><span class="risk-badge risk-medium">⚠️ Partial</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gap Analysis Section -->
+    <section id="gap-analysis" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Gap Analysis</span>
+                <h2>Current vs Required State</h2>
+                <p>Identifying gaps between current controls and policy requirements</p>
+            </div>
+
+            <!-- Gap Overview -->
+            <div class="overview-grid mb-40">
+                <div class="info-card">
+                    <div class="info-card-header" style="background: linear-gradient(135deg, #ef4444, #dc2626);">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <h3>Critical Gaps (Immediate Action)</h3>
+                    </div>
+                    <div class="info-card-content">
+                        <div class="info-row"><span class="info-label">24/7 CCTV Monitoring</span><span class="info-value text-danger">❌ Not Implemented</span></div>
+                        <div class="info-row"><span class="info-label">Backup Recording (NVR)</span><span class="info-value text-danger">❌ Not Implemented</span></div>
+                        <div class="info-row"><span class="info-label">Automatic ISP Failover</span><span class="info-value text-danger">❌ Manual Only</span></div>
+                        <div class="info-row"><span class="info-label">Diverse Fiber Routing</span><span class="info-value text-danger">❌ Single Path</span></div>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-card-header" style="background: linear-gradient(135deg, #f59e0b, #d97706);">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h3>High Priority Gaps</h3>
+                    </div>
+                    <div class="info-card-content">
+                        <div class="info-row"><span class="info-label">Anti-Tailgating Measures</span><span class="info-value text-warning">⚠️ No Turnstile</span></div>
+                        <div class="info-row"><span class="info-label">Cooling Redundancy</span><span class="info-value text-warning">⚠️ N+1 (Need N+2)</span></div>
+                        <div class="info-row"><span class="info-label">CCTV Retention</span><span class="info-value text-warning">⚠️ 30 days (Need 90)</span></div>
+                        <div class="info-row"><span class="info-label">Backup Exam Platform</span><span class="info-value text-warning">⚠️ Not Tested</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gap Closure Roadmap -->
+            <div class="risk-matrix">
+                <h3><i class="fas fa-road text-primary"></i> Gap Closure Roadmap</h3>
+                <table class="risk-table">
+                    <thead>
+                        <tr><th>Phase</th><th>Timeline</th><th>Actions</th><th>Investment</th><th>Target Score</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="risk-badge risk-critical">Phase 1</span></td>
+                            <td>0-30 Days</td>
+                            <td>24/7 CCTV, Backup NVR, SMS Alerts</td>
+                            <td>$8,500</td>
+                            <td>75%</td>
+                        </tr>
+                        <tr>
+                            <td><span class="risk-badge risk-high">Phase 2</span></td>
+                            <td>30-90 Days</td>
+                            <td>Auto-failover, Turnstile, N+2 Cooling</td>
+                            <td>$55,000</td>
+                            <td>85%</td>
+                        </tr>
+                        <tr>
+                            <td><span class="risk-badge risk-medium">Phase 3</span></td>
+                            <td>90-180 Days</td>
+                            <td>Diverse fiber, CCTV expansion, DDoS upgrade</td>
+                            <td>$20,000</td>
+                            <td>90%</td>
+                        </tr>
+                        <tr style="background: rgba(99, 102, 241, 0.1);">
+                            <td colspan="3"><strong>TOTAL INVESTMENT</strong></td>
+                            <td><strong>$83,500</strong></td>
+                            <td><strong>90%+</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Executive Summary Section -->
+    <section id="executive" class="section" style="background: rgba(255,255,255,0.02);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Recommendations</span>
+                <h2>Executive Summary</h2>
+                <p>Key actions and investment requirements for university management</p>
+            </div>
+
+            <div class="overview-grid">
+                <div class="info-card">
+                    <div class="info-card-header" style="background: linear-gradient(135deg, #ef4444, #dc2626);">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Critical Priority (30 Days)</h3>
+                    </div>
+                    <div class="info-card-content">
+                        <div class="info-row">
+                            <span class="info-label">24/7 CCTV Monitoring</span>
+                            <span class="info-value">$1,500/mo</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Backup NVR</span>
+                            <span class="info-value">$6,000</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Paper Exam Backup</span>
+                            <span class="info-value">$1,000</span>
+                        </div>
+                        <div class="info-row" style="background: rgba(239, 68, 68, 0.1); margin: 10px -25px -25px; padding: 15px 25px; border-radius: 0 0 15px 15px;">
+                            <span class="info-label"><strong>Subtotal</strong></span>
+                            <span class="info-value text-danger"><strong>$8,500</strong></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-card-header" style="background: linear-gradient(135deg, #f59e0b, #d97706);">
+                        <i class="fas fa-clock"></i>
+                        <h3>High Priority (90 Days)</h3>
+                    </div>
+                    <div class="info-card-content">
+                        <div class="info-row">
+                            <span class="info-label">Automatic ISP Failover</span>
+                            <span class="info-value">$12,000</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Anti-Tailgating Turnstile</span>
+                            <span class="info-value">$15,000</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Additional CRAC Unit</span>
+                            <span class="info-value">$25,000</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Basement Biometric</span>
+                            <span class="info-value">$3,000</span>
+                        </div>
+                        <div class="info-row" style="background: rgba(245, 158, 11, 0.1); margin: 10px -25px -25px; padding: 15px 25px; border-radius: 0 0 15px 15px;">
+                            <span class="info-label"><strong>Subtotal</strong></span>
+                            <span class="info-value text-warning"><strong>$55,000</strong></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Total Investment -->
+            <div class="risk-matrix mt-40">
+                <h3><i class="fas fa-chart-pie text-primary"></i> Total Recommended Investment</h3>
+                <table class="risk-table">
+                    <thead>
+                        <tr>
+                            <th>Category</th>
+                            <th>One-Time Cost</th>
+                            <th>Annual Cost</th>
+                            <th>Priority</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>CCTV Improvements</td>
+                            <td>$13,000</td>
+                            <td>$18,000</td>
+                            <td><span class="risk-badge risk-critical">Critical</span></td>
+                        </tr>
+                        <tr>
+                            <td>Access Control</td>
+                            <td>$18,000</td>
+                            <td>-</td>
+                            <td><span class="risk-badge risk-high">High</span></td>
+                        </tr>
+                        <tr>
+                            <td>Environmental</td>
+                            <td>$26,500</td>
+                            <td>-</td>
+                            <td><span class="risk-badge risk-high">High</span></td>
+                        </tr>
+                        <tr>
+                            <td>Network Resilience</td>
+                            <td>$12,000</td>
+                            <td>-</td>
+                            <td><span class="risk-badge risk-critical">Critical</span></td>
+                        </tr>
+                        <tr style="background: rgba(99, 102, 241, 0.1);">
+                            <td><strong>TOTAL</strong></td>
+                            <td><strong>$69,500</strong></td>
+                            <td><strong>$18,000/year</strong></td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <i class="fas fa-shield-halved"></i>
+                    <span>SUT IT Security Assessment</span>
+                </div>
+                <p>El Sewedy University of Technology - IT Building Resilience and Vendor Risk Assessment</p>
+                <p class="footer-date">December 2025</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
